@@ -1,0 +1,9 @@
+# Rust build files
+/target/
+
+# Railway project data
+/tickets.txt
+/refunds.txt
+
+# Generated reports and receipts
+/*.txt
