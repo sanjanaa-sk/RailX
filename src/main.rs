@@ -1508,7 +1508,7 @@ for ticket in &tickets {
 
     loop {
         println!("\n====================================");
-        println!("          WELCOME TO RAILX");
+        println!("          WELCOME TO RAILX - SMART RAILWAY MANAGEMENT SYSTEM        ");
         println!("       RAILWAY MANAGEMENT SYSTEM");
         println!("====================================");
 
