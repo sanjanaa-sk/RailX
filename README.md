@@ -59,3 +59,9 @@ The main objective of RailX is to simplify railway reservation operations throug
 ## 👩‍💻 Developer
 
 Developed as a Rust programming project.
+
+## 🚀 Future Improvements
+
+- Improved train search functionality.
+- Enhanced passenger management.
+- Additional reporting features.
